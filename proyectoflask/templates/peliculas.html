@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}Peliculas{% endblock %}
+
+{% block content %}
+<h2>Listado de Peliculas</h2>
+
+<form method="GET" action="/peliculas" class="search-form">
+	<input type="text" name="search" paceholder="Buscar por nombre..." value="{{ current_search }}">
+
+	<select name="titulo">
+		<option value="">Todos los titulos</option>
+		{% for role in roles %}
+			<option value="{{ titulo }}" {% if role == current_role %}selected{% endif %}>{{ titulo }}</option>
+		{% endfor %}
+	</select>
+
+	<select name="order">
+		<option value="asc" {% if current_order == 'asc' %}selected{% endif %}>A-Z</option>
+		<option value="desc" {% if current_roder == 'desc' %}selected{% endif %}>Z-A</option>
+	</select>
+
+	<button type="submit">Buscar</button>
+</form>
+
+<table>
+	<thead>
+		<tr>
+			<th>titulo</th>
+			<th>tipo</th>
+			<th>genero</th>
+		</tr>
+	</thead>
+	<tbody>
+		{% for champ in champions %}
+		<tr>
+			<td><strong>{{ titulo.name }}</strong></td>
+			<td>{{ champ.role }}</td>
+			<td><a href="/titulo/{{ champ.id }}" class="btn-link">Ver detalle</a></td>
+		</tr>
+		{% else %}
+		<tr>
+			<td colspan="3">No se encontraron peliculas.</td>
+		</tr>
+		{% endfor %}
+	</tbody>
+</table>
+{% endblock %}

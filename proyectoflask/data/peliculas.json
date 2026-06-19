@@ -1,0 +1,162 @@
+[
+  {
+    "titulo": "Inception",
+    "tipo": "Pelicula",
+    "anio": 2010,
+    "genero": "Ciencia Ficción",
+    "duracion": 148,
+    "plataformas": ["Netflix", "HBO Max", "Amazon Prime"],
+    "produccion": {
+      "nombre": "Warner Bros",
+      "pais": "Estados Unidos"
+    },
+    "multimedia": {
+      "idiomas": ["Inglés", "Español"],
+      "subtitulos": true
+    }
+  },
+  {
+    "titulo": "Stranger Things",
+    "tipo": "Serie",
+    "anio": 2016,
+    "genero": "Terror",
+    "duracion_media": 50,
+    "plataformas": ["Netflix"],
+    "produccion": {
+      "nombre": "Netflix Studios",
+      "pais": "Estados Unidos"
+    },
+    "multimedia": {
+      "idiomas": ["Inglés", "Español", "Francés"],
+      "subtitulos": true
+    }
+  },
+  {
+    "titulo": "La Casa de Papel",
+    "tipo": "Serie",
+    "anio": 2017,
+    "genero": "Thriller",
+    "duracion_media": 45,
+    "plataformas": ["Netflix"],
+    "produccion": {
+      "nombre": "Vancouver Media",
+      "pais": "España"
+    },
+    "multimedia": {
+      "idiomas": ["Español", "Inglés"],
+      "subtitulos": true
+    }
+  },
+  {
+    "titulo": "Interstellar",
+    "tipo": "Pelicula",
+    "anio": 2014,
+    "genero": "Ciencia Ficción",
+    "duracion": 169,
+    "plataformas": ["HBO Max", "Amazon Prime"],
+    "produccion": {
+      "nombre": "Paramount Pictures",
+      "pais": "Estados Unidos"
+    },
+    "multimedia": {
+      "idiomas": ["Inglés"],
+      "subtitulos": true
+    }
+  },
+  {
+    "titulo": "The Mandalorian",
+    "tipo": "Serie",
+    "anio": 2019,
+    "genero": "Aventura",
+    "duracion_media": 40,
+    "plataformas": ["Disney+"],
+    "produccion": {
+      "nombre": "Lucasfilm",
+      "pais": "Estados Unidos"
+    },
+    "multimedia": {
+      "idiomas": ["Inglés", "Español"],
+      "subtitulos": true
+    }
+  },
+  {
+    "titulo": "El Padrino",
+    "tipo": "Pelicula",
+    "anio": 1972,
+    "genero": "Drama",
+    "duracion": 175,
+    "plataformas": ["Netflix", "Amazon Prime"],
+    "produccion": {
+      "nombre": "Paramount Pictures",
+      "pais": "Estados Unidos"
+    },
+    "multimedia": {
+      "idiomas": ["Inglés", "Italiano"],
+      "subtitulos": true
+    }
+  },
+  {
+    "titulo": "Black Mirror",
+    "tipo": "Serie",
+    "anio": 2011,
+    "genero": "Ciencia Ficción",
+    "duracion_media": 55,
+    "plataformas": ["Netflix"],
+    "produccion": {
+      "nombre": "Zeppotron",
+      "pais": "Reino Unido"
+    },
+    "multimedia": {
+      "idiomas": ["Inglés"],
+      "subtitulos": true
+    }
+  },
+  {
+    "titulo": "Avatar",
+    "tipo": "Pelicula",
+    "anio": 2009,
+    "genero": "Aventura",
+    "duracion": 162,
+    "plataformas": ["Disney+", "Amazon Prime"],
+    "produccion": {
+      "nombre": "20th Century Studios",
+      "pais": "Estados Unidos"
+    },
+    "multimedia": {
+      "idiomas": ["Inglés", "Español", "Alemán"],
+      "subtitulos": true
+    }
+  },
+  {
+    "titulo": "Breaking Bad",
+    "tipo": "Serie",
+    "anio": 2008,
+    "genero": "Drama",
+    "duracion_media": 47,
+    "plataformas": ["Netflix", "HBO Max"],
+    "produccion": {
+      "nombre": "AMC Studios",
+      "pais": "Estados Unidos"
+    },
+    "multimedia": {
+      "idiomas": ["Inglés", "Español"],
+      "subtitulos": true
+    }
+  },
+  {
+    "titulo": "The Dark Knight",
+    "tipo": "Pelicula",
+    "anio": 2008,
+    "genero": "Acción",
+    "duracion": 152,
+    "plataformas": ["Netflix", "HBO Max"],
+    "produccion": {
+      "nombre": "Warner Bros",
+      "pais": "Estados Unidos"
+    },
+    "multimedia": {
+      "idiomas": ["Inglés", "Español"],
+      "subtitulos": true
+    }
+  }
+]

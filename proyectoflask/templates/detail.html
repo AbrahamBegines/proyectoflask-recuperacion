@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% blocktitle %}{{ peliculas.name }} -Detalle{% endblock %}
+
+{%block content %}
+<div class="card">
+	<h2>{{ peliculas.name }}</h2>
+	<h3><em>{{ peliculas.title }}</em></h3>
+	<ul>
+		<li><strong>Titulo:</strong> {{ pelicula.titulo }}</li>
+	</ul>
+	<p><strong>Tipo:</strong> {{ pelicula.tipo }} </p>
+	<br>
+	<a href="/peliculas" class="btn-link">Voler al listado</a>
+</div>
+{% endblock %}

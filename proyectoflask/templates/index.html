@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Inicio{% endblock %}
+
+{% block content %}
+<div class="center-content">
+	<h2>Bienvenido a mi proyecto Flask</h2>
+	<p>Haz click en el logo para ver las peliculas</p>
+	<a href="/peliculas">
+		<img src="{{ url_for('static', filename='logo.png') }}" alt="Logo peliculas" class="logo">
+	</a>
+</div>
+{% endblock %}
